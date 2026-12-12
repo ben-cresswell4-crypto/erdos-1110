@@ -1,4 +1,4 @@
-name: Palomar verification of v1.0.0
+name: Palomar verification of the density attribution correction
 on:
   push:
     branches:
@@ -10,9 +10,9 @@ jobs:
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
     with:
       repository: ben-cresswell4-crypto/erdos-1110
-      commit: '4c889214cbaad7d085bdf2564ce9f07e040a1dc6'
+      commit: '25c1ef556d896db530e0aec65791ab985abbfff1'
       pipeline_commit: 'e54accd4d2753bddebc7a485cad6f6ca73ec6df5'
-      request_id: erdos1110v10
+      request_id: erdos1110r02
       mode: full
       execution_profile: palomar-standard-v1
       options: '{"comparator_config_path":"comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
