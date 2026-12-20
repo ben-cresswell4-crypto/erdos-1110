@@ -130,10 +130,14 @@ status:
     is counted once regardless of the number of representations. The
     empty sum represents zero, which is outside the counting interval.
     Density one alone does not imply that every integer is representable.
-    The comparator target is the density theorem. The separate module
-    Companion proves the local density formula and the strengthened
-    pairwise coprimality statement. Both proofs exclude the independent
-    Challenge module, which contains a single statement placeholder.
+    Companion.lean is the Comparator solution module. It imports Solution.lean
+    and does not import Challenge.lean. The separate Challenge.lean contains
+    two deliberate statement placeholders, excluded from the solution sorry
+    count under the Palomar Challenge/Solution policy. The existing proof
+    in Companion.lean gives the local density formula and the strengthened
+    pairwise coprimality statement. This branch selects it for verification;
+    no Palomar verification of the new configuration is claimed yet.
+  # Counts below apply only to the solution, not the independent Challenge.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -143,12 +147,19 @@ status:
       comparator_config: "comparator.json"
       literature_dependencies: []
 
+    - declaration: "ErdosLewin.full_problem"
+      file: "Companion.lean"
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+
 alignment: >-
   In Erdos1110/Classification.lean, Erdos1110.density_classification proves
   the represented proportion and Erdos1110.nonrepresentable_density proves
   its complement. ErdosLewin.densities states both limits directly using
   the count from 1 through N divided by N. The first component has limit
-  d and the second has limit 1 - d, with d given by the six cases above.
+  d and the second has limit 1 - d, with d given by the six cases above. ErdosLewin.full_problem also states
+  completeness for {2,3} and an infinite pairwise coprime set of exceptions
+  for every other pair, each exception passing every congruence test.
 
 fidelity:
   divergences: >-
