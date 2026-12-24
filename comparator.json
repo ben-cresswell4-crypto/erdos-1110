@@ -1,8 +1,9 @@
 {
   "challenge_module": "Challenge",
-  "solution_module": "Solution",
+  "solution_module": "Companion",
   "theorem_names": [
-    "ErdosLewin.densities"
+    "ErdosLewin.densities",
+    "ErdosLewin.full_problem"
   ],
   "definition_names": [],
   "permitted_axioms": [
